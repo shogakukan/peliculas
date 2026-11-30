@@ -1,5 +1,5 @@
 window.DIARY = {
- "generated": "2026-11-19T10:32:24",
+ "generated": "2026-11-30T18:50:34",
  "years": {
   "2022": {
    "cine": {
@@ -95,24 +95,25 @@ window.DIARY = {
   },
   "2026": {
    "cine": {
-    "atlas caballito": 1,
+    "atlas caballito": 4,
     "cinemark abasto": 1,
     "cinemark dot": 1,
     "cinemark palermo": 18,
     "cinepolis houssay": 2,
     "cinepolis recoleta": 1,
     "gaumont": 3,
+    "imax norcenter": 1,
     "lugones": 1,
     "multiplex belgrano": 2,
     "showcase belgrano": 1,
     "teatro 25 de mayo": 1
    },
    "tv": {
-    "max": 18,
+    "max": 19,
     "mubi": 9,
     "netflix": 2,
     "prime": 4,
-    "torrent": 20,
+    "torrent": 21,
     "youtube": 1
    }
   }
