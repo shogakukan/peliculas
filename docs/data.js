@@ -1,5 +1,5 @@
 window.DIARY = {
- "generated": "2026-11-30T18:50:34",
+ "generated": "2026-12-01T10:53:21",
  "years": {
   "2022": {
    "cine": {
@@ -110,7 +110,7 @@ window.DIARY = {
    },
    "tv": {
     "max": 19,
-    "mubi": 9,
+    "mubi": 10,
     "netflix": 2,
     "prime": 4,
     "torrent": 21,
