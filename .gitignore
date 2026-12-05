@@ -4,3 +4,7 @@ letterboxd-*.zip
 
 .DS_Store
 __pycache__/
+
+# Descarga automática del export: entorno de Python y sesión de Letterboxd (no se suben)
+.venv/
+.perfil-letterboxd/
