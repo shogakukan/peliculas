@@ -1,5 +1,5 @@
 window.DIARY = {
- "generated": "2026-12-05T12:44:48",
+ "generated": "2026-12-07T18:09:46",
  "years": {
   "2022": {
    "cine": {
@@ -109,7 +109,7 @@ window.DIARY = {
     "teatro 25 de mayo": 1
    },
    "tv": {
-    "max": 21,
+    "max": 22,
     "mubi": 10,
     "netflix": 2,
     "prime": 4,
