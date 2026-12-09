@@ -1,5 +1,5 @@
 window.DIARY = {
- "generated": "2026-12-07T18:09:46",
+ "generated": "2026-12-09T09:24:23",
  "years": {
   "2022": {
    "cine": {
@@ -98,8 +98,8 @@ window.DIARY = {
     "atlas caballito": 4,
     "cinemark abasto": 1,
     "cinemark dot": 1,
-    "cinemark palermo": 18,
-    "cinepolis houssay": 2,
+    "cinemark palermo": 19,
+    "cinepolis houssay": 3,
     "cinepolis recoleta": 1,
     "gaumont": 3,
     "imax norcenter": 1,
@@ -109,7 +109,7 @@ window.DIARY = {
     "teatro 25 de mayo": 1
    },
    "tv": {
-    "max": 22,
+    "max": 23,
     "mubi": 10,
     "netflix": 2,
     "prime": 4,
